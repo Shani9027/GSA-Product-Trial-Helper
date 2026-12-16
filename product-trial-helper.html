@@ -1,0 +1,82 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Product Trial Helper</title>
+<style>
+body{font-family:system-ui,sans-serif;background:#f5f6f8;color:#1c1e21;margin:0;padding:16px}
+main{max-width:480px;margin:auto}
+section{background:#fff;border-radius:12px;padding:16px;margin-bottom:12px}
+h1{font-size:1.4rem}h2{font-size:1.05rem;margin-top:0}
+.row{display:flex;justify-content:space-between;gap:8px;align-items:center;margin:10px 0;overflow-wrap:anywhere}
+button,a.btn{background:#1a56db;color:#fff;border:0;border-radius:8px;padding:10px 14px;text-decoration:none;cursor:pointer}
+li{margin:8px 0}ul{padding-left:20px}button{flex:none}
+</style>
+</head>
+<body>
+<main>
+<h1>Product Trial Survey Helper</h1>
+<p>Unofficial page by your student ambassador. Apne jawab khud bharein.</p>
+<section>
+<h2>Form mein ye details daalein</h2>
+<div class="row"><span>Ambassador Name:<br><b id="name">Shani Sharma</b></span><button data-copy="name">Copy</button></div>
+<div class="row"><span>Ambassador Gmail:<br><b id="mail">shanisharma.fzd90@gmail.com</b></span><button data-copy="mail">Copy</button></div>
+<div class="row"><span>Ambassador GID:<br><b id="gid">9134</b></span><button data-copy="gid">Copy</button></div>
+<p>Dono surveys mein apna same email use karein.</p>
+</section>
+<section>
+<h2>1. Product Trial Survey</h2>
+<a class="btn" target="_blank" rel="noopener" href="https://producttrialsurvey.geministudentambassador.com/">Survey kholein</a>
+</section>
+<section>
+<h2>2. Product Trial Feedback (trial ke baad)</h2>
+<a class="btn" target="_blank" rel="noopener" href="https://producttrialfeedback.geministudentambassador.com/">Feedback form kholein</a>
+</section>
+<section>
+<h2>Gemini se kaam kaise karein (order mein)</h2>
+<p>[ ] wali jagah apni details likho. Gemini ka jawab padho aur apne hisaab se badlo. "Share to Docs" ya copy-paste se Doc mein daalo.</p>
+<h3>1. Plan banao</h3>
+<div class="row"><span id="g1">I am a [year] [branch] student. My 2027 focus is [focus] and my main goal is [goal]. Ask me 5 short questions, one at a time, then turn my answers into a month-wise plan for 2027.</span><button data-copy="g1">Copy</button></div>
+<h3>2. Google Doc ka content</h3>
+<div class="row"><span id="g2">Using our plan, write my Google Doc: vision board title, style, colour palette, one-line motto, track title, genre, a 3 to 6 word hook and short lyrics. Keep it simple and use only the details I gave you.</span><button data-copy="g2">Copy</button></div>
+<h3>3. Nano Banana prompt</h3>
+<div class="row"><span id="g3">Using my board title, style, colour palette and motto, write one detailed image prompt for a 2027 vision board. Include scenes that match my goals.</span><button data-copy="g3">Copy</button></div>
+<h3>4. Board sudharo (image banne ke baad)</h3>
+<div class="row"><span id="g4">Improve this vision board: make the motto stand out, add a timeline of my 2027 milestones and change [what you don't like].</span><button data-copy="g4">Copy</button></div>
+<h3>5. Lyria prompt</h3>
+<div class="row"><span id="g5">Write a music prompt for a 15 to 30 second motivational track in [genre] with the hook [hook]. Match the mood of my vision board and include my short lyrics.</span><button data-copy="g5">Copy</button></div>
+</section>
+<section>
+<h2>A. Pehle ye banao (form bharne se pehle)</h2>
+<div class="row"><span id="p1">I'm a [year] student and my focus for 2027 is [focus]. Where could I be by December 2027? What do I need to prepare, and what could get in my way?</span><button data-copy="p1">Copy</button></div>
+<div class="row"><span id="p2">What's the weakest part of this plan?</span><button data-copy="p2">Copy</button></div>
+<ul><li><b>Gemini chat:</b> neeche wala prompt apni details ke saath bhejo, phir chat ka Share link copy karo.</li><li><b>Google Doc:</b> board ka title, style, colours, motto; track ka title, genre, hook, lyrics. Font Google Sans, size 12. Share mein "Anyone with the link can view".</li><li><b>Nano Banana:</b> vision board banao. Prompt aur share link sambhal kar rakho.</li><li><b>Lyria:</b> 15–30 second ka track banao. Prompt aur share link sambhal kar rakho.</li></ul>
+</section>
+<section>
+<h2>B. 2027 Plan wale sawaal (sabse zaroori, detail mein likho)</h2>
+<ul><li><b>Area:</b> Study, Skill, Health, Travel, Career, Creative ya Campus Life mein se apna.</li><li><b>Motto:</b> ek chhoti line jo tumhare board par hai.</li><li><b>2027 kaisa dikhega:</b> "By the end of 2027, I want to ___. To get there, I will ___, ___ and ___. What could get in my way is ___."</li><li><b>Nano Banana / Lyria prompt:</b> jo bheja tha, wahi paste karo. Follow-up prompts 2 se 5.</li></ul>
+</section>
+<section>
+<h2>C. Reflections (apne session ko yaad karo)</h2>
+<ul><li><b>Win:</b> kaunsa prompt ya output sabse achha laga, aur kyun?</li><li><b>Friction:</b> kahan atke? Tumne kya badla?</li><li><b>Idea:</b> Gemini ya Nano Banana mein kaunsa feature hota to kaam aasaan hota?</li><li><b>Tools used:</b> har tool se kya kiya, ek-ek line.</li></ul>
+</section>
+<section>
+<h2>D. Choice aur ratings</h2>
+<ul><li>Pehle use kiya tha? Kitni baar try karna pada? Jo sach hai wahi chuno.</li><li>Tools ki perception, favourite tool aur star ratings tumhari apni raay hai. Koi sahi ya galat jawab nahi.</li></ul>
+</section>
+<section>
+<h2>E. Submit se pehle check</h2>
+<ul><li>Pre-Survey aur Feedback dono mein <b>same email</b>.</li><li>Ambassador Name, Gmail aur GID sahi likha hai.</li><li>Saare links incognito window mein khol kar dekho.</li></ul>
+</section>
+</main>
+<script>
+document.querySelectorAll('[data-copy]').forEach(b=>b.onclick=async()=>{
+  const el=document.getElementById(b.dataset.copy);
+  try{await navigator.clipboard.writeText(el.textContent);b.textContent='Copied'}
+  catch(e){getSelection().selectAllChildren(el);b.textContent='Selected'}
+  setTimeout(()=>b.textContent='Copy',1500);
+});
+</script>
+</body>
+</html>
